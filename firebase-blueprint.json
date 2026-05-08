@@ -1,0 +1,78 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "username": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "role": { "type": "string", "enum": ["user", "mechanic", "admin"] }
+      },
+      "required": ["username", "email", "role"]
+    },
+    "Mechanic": {
+      "title": "Mechanic",
+      "description": "Registered service provider profile",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "rating": { "type": "number" },
+        "distance": { "type": "string" },
+        "specialty": { "type": "string" },
+        "experience": { "type": "string" },
+        "image": { "type": "string", "format": "uri" },
+        "phone": { "type": "string" },
+        "lat": { "type": "number" },
+        "lng": { "type": "number" },
+        "availability": { "type": "string", "enum": ["available", "busy", "offline"] },
+        "email": { "type": "string", "format": "email" }
+      },
+      "required": ["id", "name", "rating", "specialty", "phone"]
+    },
+    "Booking": {
+      "title": "Booking",
+      "description": "Service request record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "userEmail": { "type": "string", "format": "email" },
+        "mechanicId": { "type": "string" },
+        "mechanic": { "$ref": "Mechanic" },
+        "problem": { "type": "string" },
+        "location": { "type": "string" },
+        "lat": { "type": "number" },
+        "lng": { "type": "number" },
+        "timestamp": { "type": "integer" },
+        "status": { "type": "string", "enum": ["pending", "accepted", "rejected", "completed", "cancelled"] }
+      },
+      "required": ["userId", "mechanicId", "problem", "location", "lat", "lng", "timestamp", "status"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "Public and private user profile data"
+    },
+    "mechanics/{mechanicId}": {
+      "schema": "Mechanic",
+      "description": "System-wide directory of service providers"
+    },
+    "bookings/{bookingId}": {
+      "schema": "Booking",
+      "description": "Central collection for all service requests"
+    },
+    "admins/{userId}": {
+      "schema": {
+        "title": "AdminToken",
+        "description": "Marker for administrative access",
+        "type": "object",
+        "properties": { "at": { "type": "integer" } },
+        "required": ["at"]
+      },
+      "description": "RBAC whitelist for admin roles"
+    }
+  }
+}

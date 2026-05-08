@@ -1,0 +1,7 @@
+{
+  "name": "Helpra",
+  "description": "Professional roadside assistance booking application with real-time-like experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Sharma Auto Garage",
+    "rating": 4.7,
+    "distance": "1.1 km",
+    "specialty": "Car",
+    "experience": "12 years",
+    "image": "https://gomechanic.in/blog/wp-content/uploads/2022/10/PHOTO-2022-10-01-15-34-39-2-1000x563.jpg",
+    "phone": "+919810000101",
+    "availability": "available"
+  },
+  {
+    "id": 2,
+    "name": "Om Sai Bike Service",
+    "rating": 4.5,
+    "distance": "0.9 km",
+    "specialty": "Bike",
+    "experience": "8 years",
+    "image": "https://thumbs.dreamstime.com/b/bajaj-automobile-mechanic-modifying-bike-service-center-india-staff-repairing-motorcycle-sales-standing-behind-showroom-162095939.jpg",
+    "phone": "+919810000102",
+    "availability": "busy"
+  },
+  {
+    "id": 3,
+    "name": "Delhi Truck Repair Hub",
+    "rating": 4.8,
+    "distance": "2.3 km",
+    "specialty": "Truck",
+    "experience": "15 years",
+    "image": "https://www.bharatbenz.com/assets/images/service-03.png",
+    "phone": "+919810000103",
+    "availability": "available"
+  },
+  {
+    "id": 23,
+    "name": "Kakkar Cycle Wala",
+    "rating": 4.5,
+    "distance": "0.8 km",
+    "specialty": "Cycle",
+    "experience": "6 years",
+    "image": "https://content.jdmagicbox.com/comp/dhanbad/d9/9999px326.x326.180905115713.v6d9/catalogue/anwar-cycle-repairing-shop-saraidhela-dhanbad-bicycle-repair-and-services-l5pklwj9bc.jpg",
+    "phone": "+919810000123",
+    "availability": "available"
+  },
+  {
+    "id": 5,
+    "name": "Royal Enfield Service Point",
+    "rating": 4.9,
+    "distance": "0.6 km",
+    "specialty": "Bike",
+    "experience": "9 years",
+    "image": "https://content.jdmagicbox.com/v2/comp/hyderabad/j3/040pxx40.xx40.100728144003.u6j3/catalogue/castol-bike-zone-kphb-colony-hyderabad-helmet-dealers-2cu3165.jpg",
+    "phone": "+919810000105",
+    "availability": "available"
+  },
+  {
+    "id": 21,
+    "name": "Kaur car Service Wale",
+    "rating": 4.6,
+    "distance": "1.4 km",
+    "specialty": "Car",
+    "experience": "8 years",
+    "image": "https://content3.jdmagicbox.com/v2/comp/kolkata/i1/033pxx33.xx33.211217154651.m3i1/catalogue/car-service-wale-tiljala-kolkata-tyre-dealers-sclrsbpzrh.jpg",
+    "phone": "+919810000121",
+    "availability": "offline"
+  }
+]

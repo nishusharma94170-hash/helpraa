@@ -1,0 +1,23 @@
+[
+  {
+    "bookingId": "b1",
+    "userEmail": "badsahilpmj@gmail.com",
+    "mechanicId": 1,
+    "status": "completed",
+    "timestamp": 1712985600000
+  },
+  {
+    "bookingId": "b2",
+    "userEmail": "priya@example.com",
+    "mechanicId": 5,
+    "status": "confirmed",
+    "timestamp": 1713000000000
+  },
+  {
+    "bookingId": "b3",
+    "userEmail": "badsahilpmj@gmail.com",
+    "mechanicId": 21,
+    "status": "cancelled",
+    "timestamp": 1712992800000
+  }
+]
